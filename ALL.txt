@@ -1,0 +1,12 @@
+https://raw.githubusercontent.com/sagarHackeD/copy/refs/heads/main/P1.tcl
+
+ALL.txt
+P1.tcl
+P2.tcl
+P3.tcl
+P4.java
+P5.java
+P7_Client.java
+P7_Server.java
+P8_Client.java
+P8_Server.java
