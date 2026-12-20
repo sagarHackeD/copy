@@ -1,0 +1,131 @@
+18. Write a Note On:
+
+a) Project Management Life Cycle
+
+The Project Management Life Cycle consists of different phases followed to complete a project successfully.
+
+Phases:
+
+1. Initiation:
+
+- Identify project objectives and requirements.
+- Check project feasibility.
+- Prepare project charter.
+
+2. Planning:
+
+- Prepare project schedule and budget.
+- Allocate resources.
+- Identify risks and prepare plans.
+
+3. Execution:
+
+- Perform project activities.
+- Assign tasks to team members.
+- Develop the required software.
+
+4. Monitoring and Controlling:
+
+- Monitor project progress.
+- Compare actual performance with planned performance.
+- Take corrective actions.
+
+5. Closure:
+
+- Deliver the final product.
+- Obtain customer approval.
+- Prepare final documentation.
+
+Diagram:
+
+Initiation
+
+Planning
+
+Execution
+
+Monitoring & Controlling
+
+Closure
+
+b) Plans, Method and Methodologies
+
+1. Plans:
+
+A plan is a document that describes how a project will be completed.
+
+It includes:
+
+- Project objectives.
+- Schedule and deadlines.
+- Budget and resources.
+- Risk management.
+- Quality requirements.
+
+2. Method:
+
+A method is a specific procedure or technique used to perform a particular task.
+
+Examples:
+
+- Object-oriented analysis.
+- Software testing methods.
+- Risk analysis methods.
+
+3. Methodology:
+
+A methodology is a collection of methods, rules, procedures, and guidelines used to complete a project.
+
+Examples:
+
+- Waterfall methodology.
+- Agile methodology.
+- Scrum methodology.
+- Spiral methodology.
+
+Difference:
+
+| Plan                          | Method                          | Methodology                 |
+| ----------------------------- | ------------------------------- | --------------------------- |
+| Describes what to do and when | Describes how to perform a task | Defines an overall approach |
+| Project-specific              | Task-specific                   | Process-oriented            |
+| Example: Project schedule     | Example: Testing technique      | Example: Agile              |
+
+c) Cost Benefit Techniques
+
+Cost-benefit analysis is used to determine whether the expected benefits of a project are greater than its total cost.
+
+Important Techniques:
+
+1. Payback Period:
+
+- Calculates the time required to recover the initial investment.
+- Formula:
+
+Payback=\frac{Initial Investment}{Annual Cash Inflow}
+
+2. Return on Investment (ROI):
+
+- Measures the profitability of an investment.
+
+ROI=\frac{Net Profit}{Total Investment}\times100
+
+3. Net Present Value (NPV):
+
+- Calculates the present value of future cash flows minus initial investment.
+
+NPV=\sum\_{t=1}^{n}\frac{C_t}{(1+r)^t}-C_0
+
+4. Internal Rate of Return (IRR):
+
+- It is the discount rate at which NPV becomes zero.
+
+5. Benefit-Cost Ratio (BCR):
+
+- Compares total benefits with total costs.
+
+BCR=\frac{Present Value of Benefits}{Present Value of Costs}
+
+Conclusion: Cost-benefit techniques help organizations select economically feasible projects.
+
+

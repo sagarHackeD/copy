@@ -1,0 +1,53 @@
+12. Explain IPv6 Datagram Format. 
+
+ Definition: 
+
+IPv6 (Internet Protocol Version 6) is the latest version of IP developed to overcome the address limitations of IPv4.
+
+IPv6 uses a 128-bit address and provides a simplified packet header.
+
+ IPv6 Datagram Format: 
+
+##  IPv6 Base Header – 40 Bytes 
+
+ Version (4 bits) 
+
+ Traffic Class (8 bits) 
+
+ Flow Label (20 bits) 
+
+ Payload Length (16 bits) 
+
+ Next Header (8 bits) 
+
+ Hop Limit (8 bits) 
+
+ Source Address (128 bits) 
+
+ Destination Address (128 bits) 
+
+ Extension Headers (Optional) + Data (Payload) 
+
+Fields are shown in logical order, not as equal-sized bit columns.
+
+ Fields of IPv6 Header: 
+
+1.  Version:  4 bits. Identifies the IP version as 6.
+2.  Traffic Class:  8 bits. Used to identify packet priority and traffic handling.
+3.  Flow Label:  20 bits. Identifies packets belonging to the same traffic flow.
+4.  Payload Length:  16 bits. Specifies the length of data following the fixed IPv6 header.
+5.  Next Header:  8 bits. Identifies the next header, such as TCP, UDP, or an extension header.
+6.  Hop Limit:  8 bits. Specifies the maximum number of routers a packet can pass through.
+7.  Source Address:  128 bits. Contains the sender's IPv6 address.
+8.  Destination Address:  128 bits. Contains the receiver's IPv6 address.
+
+ Advantages of IPv6: 
+
+- Large address space.
+- Simplified header format.
+- Supports automatic address configuration.
+- Improved routing efficiency.
+- Better support for security and QoS.
+
+ Conclusion:  IPv6 provides a large address space and a simplified datagram format for efficient Internet communication.
+

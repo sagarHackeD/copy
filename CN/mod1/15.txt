@@ -1,0 +1,68 @@
+15. Explain Distance Vector Routing (DVR) Algorithm With Example. 
+
+ Definition: 
+
+Distance Vector Routing (DVR) is a dynamic routing algorithm in which each router maintains a routing table containing the distance and next hop to reach every destination.
+
+It uses the Bellman-Ford algorithm to calculate the shortest path.
+
+ Working of DVR: 
+
+1. Each router maintains a distance vector table.
+2. Initially, the distance to itself is 0 and to direct neighbours is the link cost.
+3. Routers exchange their routing tables with neighbouring routers.
+4. Each router calculates the minimum distance to every destination.
+5. Routing tables are updated whenever a shorter path is found.
+6. This process continues until all routing tables become stable.
+
+ Formula: 
+
+\\[ D_x(y)=\min_v\\{C(x,v)+D_v(y)\\} \\]
+
+Where:
+
+- \\(D_x(y)\\) = Distance from router x to destination y.
+- \\(C(x,v)\\) = Cost from router x to neighbour v.
+- \\(D_v(y)\\) = Distance from neighbour v to destination y.
+
+ Example: 
+
+Consider three routers A, B, and C.
+
+Link costs: A–B = 2, B–C = 3, A–C = 10
+
+Initially, router A knows:
+
+- A to A = 0
+- A to B = 2
+- A to C = 10
+
+After receiving B's distance vector, A calculates:
+
+\\[ A\rightarrow C=2+3=5 \\]
+
+Since 5 is less than 10, A updates its routing table.
+
+ Final Routing Table at A: 
+
+| Destination | Cost | Next Hop |
+| ----------- | ---- | -------- |
+| A           | 0    | –        |
+| B           | 2    | B        |
+| C           | 5    | B        |
+
+ Advantages: 
+
+1. Simple to implement.
+2. Requires less processing.
+3. Suitable for small networks.
+4. Automatically updates routing information.
+
+ Disadvantages: 
+
+1. Slow convergence.
+2. Count-to-infinity problem.
+3. Routing loops may occur.
+
+ Conclusion:  DVR finds routes by exchanging distance information between neighbouring routers and updating routing tables using the Bellman-Ford algorithm.
+

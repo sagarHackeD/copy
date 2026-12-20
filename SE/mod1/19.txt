@@ -1,0 +1,60 @@
+19. Explain Different Types of Software Quality Models.
+
+Definition:
+
+A software quality model is a framework used to evaluate and measure the quality of software based on various characteristics.
+
+Different Software Quality Models:
+
+1. McCall's Quality Model
+
+McCall's model divides software quality into three categories:
+
+- Product Operation: Correctness, reliability, efficiency, integrity, and usability.
+- Product Revision: Maintainability, flexibility, and testability.
+- Product Transition: Portability, reusability, and interoperability.
+
+2. Boehm's Quality Model
+
+Boehm's model evaluates software quality based on:
+
+- As-is Utility: Reliability, efficiency, and usability.
+- Maintainability: Testability, understandability, and modifiability.
+- Portability: Ability to operate in different environments.
+
+3. ISO 9126 Quality Model
+
+ISO 9126 defines six major software quality characteristics:
+
+1. Functionality.
+2. Reliability.
+3. Usability.
+4. Efficiency.
+5. Maintainability.
+6. Portability.
+
+4. FURPS Model
+
+FURPS represents five software quality factors:
+
+- F – Functionality: Features provided by the software.
+- U – Usability: Ease of using the software.
+- R – Reliability: Ability to work without failure.
+- P – Performance: Speed and resource usage.
+- S – Supportability: Ease of maintenance and support.
+
+5. ISO 25010 Quality Model
+
+ISO 25010 is a modern software product quality model. Its product quality characteristics include:
+
+1. Functional suitability.
+2. Performance efficiency.
+3. Compatibility.
+4. Interaction capability (usability in earlier editions).
+5. Reliability.
+6. Security.
+7. Maintainability.
+8. Flexibility.
+
+Conclusion: Software quality models provide standards for evaluating software and improving its reliability, usability, and maintainability.
+

@@ -1,0 +1,83 @@
+13. Write Dijkstra's Algorithm to Compute a Shortest Path Through Graph With Example. 
+
+ Definition: 
+
+Dijkstra's algorithm is a shortest-path algorithm used to find the minimum distance from one source vertex to all other vertices in a weighted graph with non-negative edge weights.
+
+ Algorithm: 
+
+1. Initialize the distance of the source vertex as 0.
+2. Initialize all other vertices' distances as infinity.
+3. Mark all vertices as unvisited.
+4. Select the unvisited vertex having the smallest distance.
+5. Update the distances of its neighbouring vertices.
+6. Mark the selected vertex as visited.
+7. Repeat until all reachable vertices are visited.
+
+ Pseudocode: 
+
+```
+DIJKSTRA(G, source)
+
+1. For each vertex v in G:
+       dist[v] = INFINITY
+       visited[v] = FALSE
+       parent[v] = NULL
+
+2. dist[source] = 0
+
+3. Repeat:
+       u = unvisited vertex with minimum dist[u]
+
+       If no such vertex exists:
+           Break
+
+       visited[u] = TRUE
+
+       For each neighbour v of u:
+           If visited[v] = FALSE:
+               newDist = dist[u] + weight(u,v)
+
+               If newDist < dist[v]:
+                   dist[v] = newDist
+                   parent[v] = u
+
+4. Return dist and parent
+```
+
+ Example: 
+
+Consider the following weighted graph:
+
+Find the shortest paths from source A.
+
+ Step-by-step calculation: 
+
+| Vertex | Shortest distance from A |
+| ------ | ------------------------ |
+| A      | 0                        |
+| B      | 1                        |
+| C      | 3                        |
+| D      | 4                        |
+
+Explanation:
+
+- A → B = 1
+- A → B → C = 1 + 2 = 3
+- A → D = 4
+
+Therefore, the shortest paths are:
+
+- A to B = A → B (Cost 1)
+- A to C = A → B → C (Cost 3)
+- A to D = A → D (Cost 4)
+
+ Applications: 
+
+1. Used in OSPF routing protocol.
+2. Used in GPS navigation.
+3. Used in network routing.
+4. Used in transportation systems.
+
+ Conclusion:  Dijkstra's algorithm finds the shortest path from a source vertex to all other reachable vertices efficiently when edge weights are non-negative.
+

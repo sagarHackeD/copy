@@ -1,0 +1,62 @@
+17. Explain Project Management and Management Control Process.
+
+Project Management:
+
+Project management is the process of planning, organizing, directing, and controlling resources to achieve specific project objectives within time, cost, and quality constraints.
+
+Activities of Project Management:
+
+1. Project planning.
+2. Resource allocation.
+3. Scheduling activities.
+4. Risk management.
+5. Team coordination.
+6. Quality management.
+7. Project monitoring and control.
+
+Management Control Process:
+
+Management control is the process of measuring actual project performance and comparing it with planned performance to take corrective actions.
+
+Steps in Management Control Process:
+
+1. Establish Standards:
+
+- Set project objectives, budget, schedule, and quality standards.
+
+2. Measure Performance:
+
+- Collect information about actual project progress.
+
+3. Compare Performance:
+
+- Compare actual results with planned targets.
+
+4. Identify Variations:
+
+- Find differences between planned and actual performance.
+
+5. Take Corrective Actions:
+
+- Correct problems by adjusting resources, schedules, or activities.
+
+6. Follow-up:
+
+- Monitor the changes to ensure that the project is back on track.
+
+Diagram:
+
+1. Set Standards
+
+2. Measure Actual Performance
+
+3. Compare with Standards
+
+4. Identify Deviations
+
+5. Take Corrective Action
+
+The process is repeated continuously during the project.
+
+Conclusion: Project management ensures proper execution, while management control ensures that project activities remain within planned limits.
+

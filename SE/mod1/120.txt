@@ -1,0 +1,40 @@
+120. Differentiate Between Product and Process Quality Management.
+
+Product Quality Management:
+
+Product quality management focuses on ensuring that the final software product satisfies customer requirements and quality standards.
+
+Process Quality Management:
+
+Process quality management focuses on improving the development process used to create the software.
+
+Differences:
+
+| Product Quality Management                        | Process Quality Management                     |
+| ------------------------------------------------- | ---------------------------------------------- |
+| Focuses on final software product.                | Focuses on software development process.       |
+| Checks product quality.                           | Improves process quality.                      |
+| Identifies defects in software.                   | Prevents defects during development.           |
+| Includes software testing.                        | Includes process monitoring and improvement.   |
+| Measures reliability, usability, and performance. | Measures process efficiency and effectiveness. |
+| Concerned with customer satisfaction.             | Concerned with continuous process improvement. |
+| Example: Testing an application.                  | Example: Improving coding standards.           |
+
+Activities of Product Quality Management:
+
+1. Software testing.
+2. Quality assurance.
+3. Defect identification.
+4. Product validation.
+5. Performance evaluation.
+
+Activities of Process Quality Management:
+
+1. Process planning.
+2. Process monitoring.
+3. Process improvement.
+4. Quality audits.
+5. Standardization.
+
+Conclusion: Product quality management improves the quality of the final software, whereas process quality management improves the methods used to develop it.
+

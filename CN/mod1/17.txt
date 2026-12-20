@@ -1,0 +1,48 @@
+17. Briefly Explain SSH. 
+
+ Definition: 
+
+SSH (Secure Shell) is a network protocol used to securely access and manage remote computers over an unsecured network.
+
+It provides encrypted communication between a client and a server.
+
+ Working of SSH: 
+
+1. The SSH client sends a connection request to the SSH server.
+2. The server authenticates itself to the client.
+3. A secure encrypted connection is established.
+4. The client authenticates using a password or public key.
+5. The user can execute commands on the remote system securely.
+
+ SSH Architecture: 
+
+ SSH Client 
+
+User's computer
+
+ Encrypted SSH Connection 
+
+TCP port 22
+
+ SSH Server 
+
+Remote computer
+
+ Features of SSH: 
+
+1.  Encryption:  Protects data from unauthorized access.
+2.  Authentication:  Supports password and public-key authentication.
+3.  Remote Login:  Allows users to access remote computers.
+4.  Secure File Transfer:  Supports SCP and SFTP.
+5.  Port Forwarding:  Provides secure tunnelling of network traffic.
+
+ Example: 
+
+To connect to a remote Linux server:
+
+```
+ssh username@192.168.1.100
+```
+
+ Conclusion:  SSH provides secure remote login, command execution, and file transfer over a network.
+

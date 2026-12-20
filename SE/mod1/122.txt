@@ -1,0 +1,67 @@
+122. Write a Note on Decomposition Techniques.
+
+Definition:
+
+Decomposition techniques are software cost estimation methods in which a large software project is divided into smaller and manageable parts to estimate effort, cost, and development time.
+
+They make estimation easier and more accurate.
+
+Types of Decomposition Techniques:
+
+1. Problem-Based Estimation
+
+In this technique, the software project is divided based on its functional requirements.
+
+It includes:
+
+- LOC (Lines of Code): Estimate the number of source code lines required.
+- Function Point (FP): Estimate software size based on functionality provided to users.
+
+Function points are calculated using:
+
+FP=UFC\times VAF
+
+Where:
+
+- UFC = Unadjusted Function Count.
+- VAF = Value Adjustment Factor.
+
+2. Process-Based Estimation
+
+In this technique, the project is divided into different software engineering activities.
+
+Steps:
+
+1. Identify all development activities.
+2. Divide activities into smaller tasks.
+3. Estimate the effort for each task.
+4. Calculate the total effort.
+5. Estimate total project cost and time.
+
+Example:
+
+| Activity             | Estimated Effort |
+| -------------------- | ---------------- |
+| Requirement analysis | 10 hours         |
+| Design               | 15 hours         |
+| Coding               | 40 hours         |
+| Testing              | 20 hours         |
+| Documentation        | 5 hours          |
+| Total            | 90 hours     |
+
+3. Use Case-Based Estimation
+
+- Estimates software size based on the number and complexity of use cases.
+- Considers actors and interactions.
+- Useful for object-oriented software projects.
+
+Advantages of Decomposition Techniques:
+
+1. Simplifies large projects.
+2. Improves estimation accuracy.
+3. Helps in resource allocation.
+4. Makes project planning easier.
+5. Identifies project risks early.
+
+Conclusion: Decomposition techniques divide complex software projects into smaller parts, making effort, cost, and time estimation easier and more reliable.
+

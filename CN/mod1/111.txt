@@ -1,0 +1,23 @@
+111Quick Revision – Important Topics 
+
+| Question   | Important points to remember              |
+| ---------- | ----------------------------------------- |
+| OSPF       | Link-state, LSA, LSDB, Dijkstra           |
+| IPv6       | 128-bit address, 40-byte header           |
+| Dijkstra   | Minimum distance, non-negative weights    |
+| Subnetting | Network division, CIDR, broadcast domains |
+| DVR        | Distance vector, Bellman-Ford             |
+| DNS        | Resolver, Root, TLD, Authoritative        |
+| SSH        | Encryption, authentication, port 22       |
+| HTTP       | Request, response, methods, status codes  |
+| FTP        | Control port 21, data connection          |
+| E-mail     | SMTP, POP3, IMAP, MIME                    |
+
+ VTU 5-mark exam tip: 
+
+- Start with a clear definition (1 mark).
+- Explain 5–6 important points (2 marks).
+- Draw a neat labelled diagram wherever applicable (1 mark).
+- Include an example, formula, or application (1 mark).
+
+For numerical or algorithm questions like Dijkstra, DVR, and subnetting, always show the calculation steps rather than writing only the final answer.

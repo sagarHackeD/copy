@@ -1,0 +1,18 @@
+123 Quick Revision–Important Topics
+
+
+| Question             | Important keywords                                                       |
+| -------------------- | ------------------------------------------------------------------------ |
+| Agility              | 12 Agile principles                                                      |
+| XP Process           | Planning, Design, Coding, Testing, Release                               |
+| Agile Models         | Scrum, ASD, DSDM, Crystal, FDD, Lean                                     |
+| Modelling Principles | Analysis, Design, Architecture, Components                               |
+| SDLC                 | Requirements, Planning, Design, Coding, Testing, Deployment, Maintenance |
+| Contract Management  | Preparation, Negotiation, Execution, Closure                             |
+| Management Control   | Standards, Measurement, Comparison, Correction                           |
+| Project Life Cycle   | Initiation, Planning, Execution, Monitoring, Closure                     |
+| Cost Benefit         | Payback, ROI, NPV, IRR, BCR                                              |
+| Quality Models       | McCall, Boehm, ISO 9126, FURPS, ISO 25010                                |
+| Quality Management   | Product vs Process                                                       |
+| Empirical Models     | COCOMO, Putnam, Walston-Felix, Bailey-Basili                             |
+| Decomposition        | Problem-based, Process-based, Use-case-based                             |

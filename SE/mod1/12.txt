@@ -1,0 +1,56 @@
+12. Define and Explain Extreme Programming (XP) Process With Neat Diagram.
+
+Definition:
+
+Extreme Programming (XP) is an Agile software development methodology that emphasizes customer satisfaction, continuous feedback, frequent releases, and high-quality software.
+
+It is suitable for projects where requirements change frequently.
+
+Phases of Extreme Programming:
+
+1. Planning: Customers write user stories describing the required features. Developers estimate the effort and prioritize the stories.
+
+2. Designing: A simple design is created for the required functionality. XP follows the principle of keeping the design simple.
+
+3. Coding: Developers write code using pair programming, coding standards, and continuous integration.
+
+4. Testing: Unit testing and acceptance testing are performed to identify errors and ensure customer satisfaction.
+
+5. Release: Working software is delivered to the customer in small and frequent releases.
+
+Neat Diagram:
+
+Planning
+
+User stories and estimates
+
+Designing
+
+Simple design and prototypes
+
+Coding
+
+Pair programming and integration
+
+Testing
+
+Unit and acceptance testing
+
+Release
+
+Deliver working software
+
+Feedback from customer is used to plan the next iteration.
+
+Important Practices of XP:
+
+- Pair programming.
+- Test-driven development (TDD).
+- Continuous integration.
+- Simple design.
+- Refactoring.
+- Small releases.
+- Collective code ownership.
+
+Conclusion: XP improves software quality and customer satisfaction through continuous testing, communication, and frequent releases.
+

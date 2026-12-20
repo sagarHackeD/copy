@@ -1,0 +1,76 @@
+110. Describe the Architecture of Electronic Mail. 
+
+ Definition: 
+
+Electronic Mail (E-mail) is an application-layer service used to exchange digital messages between users over a network.
+
+It uses protocols such as SMTP, POP3, and IMAP.
+
+ Architecture of Electronic Mail: 
+
+ Sender's User Agent 
+
+Compose email
+
+ Sender's Mail Server 
+
+Message queue and SMTP
+
+ Internet / DNS / SMTP 
+
+Transfers message to recipient's mail server
+
+ Receiver's Mail Server 
+
+Stores incoming email
+
+ Receiver's User Agent 
+
+Reads email using IMAP or POP3
+
+ Components of Electronic Mail: 
+
+1.  User Agent (UA): 
+
+- Provides an interface to compose, send, receive, and read emails.
+- Examples: Gmail, Outlook, Thunderbird.
+
+2.  Mail Transfer Agent (MTA): 
+
+- Transfers email messages between mail servers.
+- Uses SMTP protocol.
+
+3.  Mail Delivery Agent (MDA): 
+
+- Delivers incoming messages into the recipient's mailbox.
+
+4.  Mail Access Agent (MAA): 
+
+- Allows users to retrieve emails from the mail server.
+- Uses POP3 or IMAP.
+
+5.  DNS: 
+
+- Finds the recipient's mail server using MX records.
+
+ Protocols Used: 
+
+| Protocol | Purpose                                       |
+| -------- | --------------------------------------------- |
+| SMTP     | Sending and transferring emails               |
+| POP3     | Downloading emails                            |
+| IMAP     | Accessing and synchronizing emails            |
+| MIME     | Supporting attachments and multimedia content |
+| DNS      | Finding the recipient's mail server           |
+
+ Working of E-mail: 
+
+1. Sender composes an email using a user agent.
+2. Email is sent to the sender's mail server using SMTP.
+3. DNS MX records identify the receiver's mail server.
+4. SMTP transfers the email to the receiver's mail server.
+5. The receiver's server stores the email.
+6. Receiver accesses the email using POP3 or IMAP.
+
+ Conclusion:  Electronic mail architecture uses different agents and protocols to send, transfer, store, and retrieve messages over the Internet.
+

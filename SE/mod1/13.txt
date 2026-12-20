@@ -1,0 +1,46 @@
+13. List and Explain Other Agile Process Models.
+
+Agile process models are software development approaches that support iterative development, customer feedback, and changing requirements.
+
+Different Agile Process Models:
+
+1. Scrum:
+
+- Scrum divides the project into short iterations called Sprints.
+- Each Sprint usually lasts 1–4 weeks.
+- It uses Product Backlog, Sprint Backlog, and Daily Scrum meetings.
+- Scrum roles include Product Owner, Scrum Master, and Developers.
+
+2. Adaptive Software Development (ASD):
+
+- ASD is designed for projects with frequently changing requirements.
+- It follows three main phases:
+  - Speculation.
+  - Collaboration.
+  - Learning.
+
+3. Dynamic Systems Development Method (DSDM):
+
+- DSDM focuses on rapid software delivery.
+- It follows timeboxing and active user involvement.
+- It uses the MoSCoW prioritization technique.
+
+4. Crystal:
+
+- Crystal is a family of Agile methodologies.
+- It focuses on people, communication, and teamwork.
+- The process is selected according to project size and complexity.
+
+5. Feature Driven Development (FDD):
+
+- FDD develops software based on small client-valued features.
+- It follows five activities: Develop overall model, Build feature list, Plan by feature, Design by feature, and Build by feature.
+
+6. Lean Software Development:
+
+- Lean focuses on eliminating waste.
+- It improves delivery speed and quality.
+- It emphasizes continuous improvement.
+
+Conclusion: Agile process models provide flexibility and help teams deliver software faster with better customer involvement.
+

@@ -1,0 +1,58 @@
+16. Explain Domain Name System (DNS). 
+
+ Definition: 
+
+DNS (Domain Name System) is an application-layer protocol that converts human-readable domain names into IP addresses.
+
+For example, it converts `www.google.com` into its corresponding IP address.
+
+ Working of DNS: 
+
+1. The user enters a domain name in the browser.
+2. The browser checks its local DNS cache.
+3. If the address is not available, a request is sent to the DNS resolver.
+4. The resolver contacts the Root DNS server.
+5. The Root server directs it to the TLD server.
+6. The TLD server directs it to the Authoritative DNS server.
+7. The authoritative server returns the IP address.
+8. The browser uses the IP address to connect to the destination server.
+
+ DNS Architecture Diagram: 
+
+ User / Web Browser 
+
+ DNS Resolver 
+
+ Root DNS Server 
+
+ TLD Server (.com, .org, .in) 
+
+ Authoritative DNS Server 
+
+ IP Address Returned to Browser 
+
+ Types of DNS Servers: 
+
+1. DNS Resolver.
+2. Root Name Server.
+3. Top-Level Domain (TLD) Server.
+4. Authoritative Name Server.
+
+ Common DNS Records: 
+
+- A – Maps a domain to an IPv4 address.
+- AAAA – Maps a domain to an IPv6 address.
+- MX – Specifies mail servers.
+- CNAME – Specifies an alias for another domain.
+- NS – Identifies name servers.
+
+ Advantages: 
+
+1. Easy access to websites.
+2. Eliminates the need to remember IP addresses.
+3. Supports distributed database management.
+4. Provides scalability.
+5. Supports email routing.
+
+ Conclusion:  DNS acts as the Internet's phonebook by translating domain names into IP addresses.
+

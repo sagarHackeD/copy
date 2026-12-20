@@ -1,0 +1,87 @@
+18. Write a Note on Request and Response Message Formats of HTTP. 
+
+ Definition: 
+
+HTTP (Hypertext Transfer Protocol) is an application-layer protocol used for communication between web clients and web servers.
+
+It follows a request-response communication model.
+
+###  A) HTTP Request Message Format 
+
+An HTTP request is sent by the client to the server to request a resource.
+
+ Format: 
+
+ Request Line 
+
+Method + URL + HTTP Version
+
+ Header Fields 
+
+Host, User-Agent, Accept, etc.
+
+ Blank Line 
+
+ Message Body (Optional) 
+
+Data sent to the server
+
+ Example: 
+
+```
+GET /index.html HTTP/1.1
+Host: www.example.com
+User-Agent: Chrome
+Accept: text/html
+```
+
+ Request Methods: 
+
+- GET – Retrieves data.
+- POST – Sends data to the server.
+- PUT – Updates or creates a resource.
+- DELETE – Deletes a resource.
+- HEAD – Retrieves headers only.
+
+###  B) HTTP Response Message Format 
+
+An HTTP response is sent by the server to the client after processing the request.
+
+ Format: 
+
+ Status Line 
+
+HTTP Version + Status Code + Reason Phrase
+
+ Header Fields 
+
+Content-Type, Content-Length, Date, etc.
+
+ Blank Line 
+
+ Message Body (Optional) 
+
+HTML page, JSON data, etc.
+
+ Example: 
+
+```
+HTTP/1.1 200 OK
+Content-Type: text/html
+Content-Length: 45
+
+<h1>Welcome to My Website</h1>
+```
+
+ HTTP Status Codes: 
+
+| Code | Meaning               |
+| ---- | --------------------- |
+| 200  | OK                    |
+| 301  | Moved Permanently     |
+| 400  | Bad Request           |
+| 404  | Not Found             |
+| 500  | Internal Server Error |
+
+ Conclusion:  HTTP request and response messages allow clients and servers to exchange web resources and information.
+
