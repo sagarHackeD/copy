@@ -1,0 +1,17 @@
+35. Show S → aS | aSbS | ε is ambiguous (string aab)
+
+LMD 1 (start with S → aS): S ⇒ aS ⇒ aaSbS ⇒ aabS ⇒ aab
+
+LMD 2 (start with S → aSbS): S ⇒ aSbS ⇒ aaSbS ⇒ aabS ⇒ aab
+
+Tree 1                 Tree 2
+S                      S
+├── a                  ├── a
+└── S                  ├── S
+    ├── a              │   ├── a
+    ├── S ── ε         │   └── S ── ε
+    ├── b              ├── b
+    └── S ── ε         └── S ── ε
+
+Two different parse trees give aab, so the grammar is ambiguous.
+

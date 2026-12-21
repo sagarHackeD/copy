@@ -1,0 +1,27 @@
+42. LMD, RMD and parse tree for +\*-xyxy
+
+Grammar: E → +EE | \*EE | -EE | x | y
+
+LMD
+
+E ⇒ +EE ⇒ +*EEE ⇒ +*-EEEE ⇒ +*-xEEE
+  ⇒ +*-xyEE ⇒ +*-xyxE ⇒ +*-xyxy
+
+RMD
+
+E ⇒ +EE ⇒ +Ey ⇒ +*EEy ⇒ +*Exy
+  ⇒ +*-EExy ⇒ +*-Eyxy ⇒ +*-xyxy
+
+Parse tree
+
+E
+├── +
+├── E
+│   ├── *
+│   ├── E
+│   │   ├── -
+│   │   ├── E ── x
+│   │   └── E ── y
+│   └── E ── x
+└── E ── y
+

@@ -1,0 +1,13 @@
+31. Design CFGs
+G = {V,t,P,S}
+
+(i) At most three a’s, Σ = {a, b}. Each variable records how many a’s have been used.
+S → bS | aA | ε
+A → bA | aB | ε
+B → bB | aC | ε
+C → bC | ε
+
+(ii) At least one a.
+S → bS | aA
+A → aA | bA | ε
+

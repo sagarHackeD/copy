@@ -1,0 +1,29 @@
+33. LMD, RMD and parse tree for aaabab
+
+Grammar: S → AbB, A → aA | ε, B → aB | bB | ε, D → a | ε. (D is unreachable from S, so it plays no part.)
+
+LMD
+
+S ⇒ AbB ⇒ aAbB ⇒ aaAbB ⇒ aaaAbB ⇒ aaabB ⇒ aaabaB ⇒ aaababB ⇒ aaabab
+
+RMD
+
+S ⇒ AbB ⇒ AbaB ⇒ AbabB ⇒ Abab ⇒ aAbab ⇒ aaAbab ⇒ aaaAbab ⇒ aaabab
+
+Parse tree
+
+S
+├── A
+│   ├── a
+│   └── A
+│       ├── a
+│       └── A
+│           ├── a
+│           └── A ── ε
+├── b
+└── B
+    ├── a
+    └── B
+        ├── b
+        └── B ── ε
+

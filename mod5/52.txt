@@ -1,0 +1,95 @@
+52. TM for L = {aⁿbⁿcⁿ | n ≥ 1}
+
+Idea: in each pass mark one a as X, one b as Y and one c as Z. At the end, check that nothing is left unmarked.
+
+Transition diagram
+
+    a/X,R  b/Y,R  c/Z,L
+→(q0)──▶(q1)──▶(q2)──▶(q3)
+   ▲                    │
+   └──────── X/X,R ─────┘
+
+(q0)──Y/Y,R──▶(q4)──B/B,R──▶((qf))
+
+  Self-loops
+  q1: a/a,R   Y/Y,R
+  q2: b/b,R   Z/Z,R
+  q3: a/a,L   b/b,L   Y/Y,L   Z/Z,L
+  q4: Y/Y,R   Z/Z,R
+
+Moves for aabbcc
+
+q0aabbcc ⊢ Xq1abbcc ⊢ Xaq1bbcc ⊢ XaYq2bcc ⊢ XaYbq2cc
+⊢ XaYq3bZc ⊢ Xaq3YbZc ⊢ Xq3aYbZc ⊢ q3XaYbZc ⊢ Xq0aYbZc
+⊢ XXq1YbZc ⊢ XXYq1bZc ⊢ XXYYq2Zc ⊢ XXYYZq2c ⊢ XXYYq3ZZ
+⊢ XXYq3YZZ ⊢ XXq3YYZZ ⊢ Xq3XYYZZ ⊢ XXq0YYZZ ⊢ XXYq4YZZ
+⊢ XXYYq4ZZ ⊢ XXYYZq4Z ⊢ XXYYZZq4B ⊢ XXYYZZBqf    ACCEPTED
+
+### Q3. Halting Problem and Post Correspondence Problem
+
+Halting Problem: given a TM M and input w, does M halt on w? It is undecidable.
+
+Proof:
+
+1. Assume a TM H(M, w) always halts and correctly answers whether M halts on w.
+2. Build D(M): run H(M, M). If H says “halts”, loop forever. Otherwise halt.
+3. Run D(D). If D(D) halts, H said so, so D loops. If D(D) loops, H said so, so D halts.
+4. Both cases contradict themselves, so H cannot exist.
+
+Post Correspondence Problem: given two lists of strings A = (w1, …, wk) and B = (x1, …, xk), is there a sequence of indices i1, …, im (m ≥ 1) with w\_i1…w\_im = x\_i1…x\_im?
+
+|i|wᵢ   |xᵢ |
+|-|-----|---|
+|1|1    |111|
+|2|10111|10 |
+|3|10   |0  |
+
+The sequence 2, 1, 1, 3 works: both sides give 101111110. In general PCP is undecidable. This is shown by reducing the TM acceptance problem to Modified PCP, and then Modified PCP to PCP.
+
+### Q4. Decidability and quantum computers
+
+(i) Decidable and undecidable languages
+
+- Decidable (recursive): some TM always halts and answers accept or reject. Examples: DFA membership, CFG membership, CFG emptiness.
+- Recognisable (recursively enumerable): some TM accepts every string in the language, but may loop on others. The halting language is recognisable but not decidable.
+- Undecidable: no TM decides it. Examples: halting problem, PCP, CFG ambiguity.
+- A language is decidable exactly when both it and its complement are recognisable.
+
+(ii) Quantum computers
+
+- They use qubits, which can be in a superposition α|0⟩ + β|1⟩ with |α|² + |β|² = 1.
+- They rely on superposition, entanglement and interference. Measuring a qubit collapses it to 0 or 1.
+- Shor’s algorithm factors integers in polynomial time. Grover’s algorithm searches N items in about √N steps.
+- They can be much faster for some problems, but they cannot solve undecidable problems, because a classical computer can simulate them.
+- Current limits include noise, decoherence and the cost of error correction.
+
+### Q5. Church–Turing thesis
+
+Statement: any function computable by an effective procedure (algorithm) can be computed by a Turing machine.
+
+  λ-calculus ──────────┐
+  Recursive functions ─┤
+  Post systems ────────┼──▶ Turing Machine ◀══▶ Intuitive notion
+  RAM model ───────────┤    (same power)        of “algorithm”
+  Multi-tape TM ───────┘                        (thesis)
+
+The models on the left are proved equivalent to TMs. The link to the intuitive notion of an algorithm is a thesis: it cannot be proved, because “algorithm” is informal. No counterexample is known. It implies that a problem no TM can solve has no algorithm at all.
+
+### Q6. TM for L = {0ⁿ1ⁿ | n ≥ 0}
+
+A TM is the 7-tuple (Q, Σ, Γ, δ, q0, B, F) defined in Q1. Here each 0 is marked X and its matching 1 is marked Y.
+
+| State | 0 | 1 | X | Y | B |
+| --- | --- | --- | --- | --- | --- |
+| q0 | (q1, X, R) | – | – | (q3, Y, R) | (qf, B, R) |
+| q1 | (q1, 0, R) | (q2, Y, L) | – | (q1, Y, R) | – |
+| q2 | (q2, 0, L) | – | (q0, X, R) | (q2, Y, L) | – |
+| q3 | – | – | – | (q3, Y, R) | (qf, B, R) |
+| qf | – | – | – | – | – |
+
+Moves for 0011
+
+q00011 ⊢ Xq1011 ⊢ X0q111 ⊢ Xq20Y1 ⊢ q2X0Y1 ⊢ Xq00Y1
+⊢ XXq1Y1 ⊢ XXYq11 ⊢ XXq2YY ⊢ Xq2XYY ⊢ XXq0YY ⊢ XXYq3Y
+⊢ XXYYq3B ⊢ XXYYBqf    ACCEPTED
+

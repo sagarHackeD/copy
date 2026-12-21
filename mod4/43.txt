@@ -1,0 +1,34 @@
+43. Convert to CNF
+
+Grammar: S → ASB | ε, A → aAS | a, B → SbS | A | bb
+
+Step 1. S appears on a right side, so add a new start S0 → S.
+
+Step 2, remove ε. S is nullable.
+
+S0 → S | ε
+S  → ASB | AB
+A  → aAS | aA | a
+B  → SbS | bS | Sb | b | A | bb
+
+Step 3, remove units (S0 → S, B → A).
+
+S0 → ASB | AB | ε
+S  → ASB | AB
+A  → aAS | aA | a
+B  → SbS | bS | Sb | b | bb | aAS | aA | a
+
+Step 4. Replace terminals with X → a, Y → b, and break long rules with C → SB, D → AS, E → YS.
+
+Final CNF
+
+S0 → AC | AB | ε
+S  → AC | AB
+A  → XD | XA | a
+B  → SE | YS | SY | YY | XD | XA | a | b
+C  → SB
+D  → AS
+E  → YS
+X  → a
+Y  → b
+

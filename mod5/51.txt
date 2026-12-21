@@ -1,0 +1,19 @@
+51. Turing Machine: definition and working
+
+A TM is a 7-tuple M = (Q, Σ, Γ, δ, q0, B, F):
+
+- Q: finite set of states. q0 ∈ Q is the start state and F ⊆ Q the final states.
+- Σ: input alphabet. Γ: tape alphabet, with Σ ⊂ Γ.
+- B ∈ Γ − Σ: the blank symbol.
+- δ: Q × Γ → Q × Γ × {L, R}, a partial function.
+
+   ... | B | a | a | b | b | B | ...   infinite tape
+                 ▲
+                 │  read/write head (moves L or R)
+         ┌───────┴────────┐
+         │ Finite control │
+         │  (state q)     │
+         └────────────────┘
+
+Working. In each step the machine reads the symbol under the head. Based on that symbol and the current state, it writes a symbol, changes state and moves one cell left or right. It accepts on entering a final state. It rejects if it halts elsewhere, and it may also run forever.
+
