@@ -1,23 +1,23 @@
 41. Remove ε-productions and unit productions
 
-Grammar: S → aA | aBB, A → aAA | ε, B → bB | bbC, C → B
+Grammar: S -> aA | aBB, A -> aAA | ε, B -> bB | bbC, C -> B
 
 Step 1, ε-productions. Only A is nullable.
 
-S → aA | a | aBB
-A → aAA | aA | a
-B → bB | bbC
-C → B
+S -> aA | a | aBB
+A -> aAA | aA | a
+B -> bB | bbC
+C -> B
 
-Step 2, unit productions. Replace C → B with B’s rules.
+Step 2, unit productions. Replace C -> B with B’s rules.
 
-S → aA | a | aBB
-A → aAA | aA | a
-B → bB | bbC
-C → bB | bbC
+S -> aA | a | aBB
+A -> aAA | aA | a
+B -> bB | bbC
+C -> bB | bbC
 
 Further simplification. B and C can never derive a terminal string, so they are useless. Removing them gives:
 
-S → aA | a
-A → aAA | aA | a
+S -> aA | a
+A -> aAA | aA | a
 

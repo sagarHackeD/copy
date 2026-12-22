@@ -5,7 +5,7 @@ A TM is a 7-tuple M = (Q, Σ, Γ, δ, q0, B, F):
 - Q: finite set of states. q0 ∈ Q is the start state and F ⊆ Q the final states.
 - Σ: input alphabet. Γ: tape alphabet, with Σ ⊂ Γ.
 - B ∈ Γ − Σ: the blank symbol.
-- δ: Q × Γ → Q × Γ × {L, R}, a partial function.
+- δ: Q × Γ -> Q × Γ × {L, R}, a partial function.
 
    ... | B | a | a | b | b | B | ...   infinite tape
                  ▲

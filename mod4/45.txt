@@ -4,9 +4,9 @@ Note: the question as worded is wrong on one point. CFLs are closed under union,
 
 Let G1 (start S1) and G2 (start S2) generate L1 and L2, with disjoint variables. Let S be a new start symbol.
 
-- Union: add S → S1 | S2. Every derivation picks one grammar, so it generates L1 ∪ L2.
-- Concatenation: add S → S1S2. S1 yields a string of L1 and S2 one of L2, so it generates L1L2.
-- Star: add S → S1S | ε. This yields zero or more strings of L1, so it generates L1\*.
+- Union: add S -> S1 | S2. Every derivation picks one grammar, so it generates L1 ∪ L2.
+- Concatenation: add S -> S1S2. S1 yields a string of L1 and S2 one of L2, so it generates L1L2.
+- Star: add S -> S1S | ε. This yields zero or more strings of L1, so it generates L1\*.
 
 Each new grammar is context-free.
 

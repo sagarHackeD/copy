@@ -1,14 +1,14 @@
 33. LMD, RMD and parse tree for aaabab
 
-Grammar: S → AbB, A → aA | ε, B → aB | bB | ε, D → a | ε. (D is unreachable from S, so it plays no part.)
+Grammar: S -> AbB, A -> aA | ε, B -> aB | bB | ε, D -> a | ε. (D is unreachable from S, so it plays no part.)
 
 LMD
 
-S ⇒ AbB ⇒ aAbB ⇒ aaAbB ⇒ aaaAbB ⇒ aaabB ⇒ aaabaB ⇒ aaababB ⇒ aaabab
+S -> AbB -> aAbB -> aaAbB -> aaaAbB -> aaabB -> aaabaB -> aaababB -> aaabab
 
 RMD
 
-S ⇒ AbB ⇒ AbaB ⇒ AbabB ⇒ Abab ⇒ aAbab ⇒ aaAbab ⇒ aaaAbab ⇒ aaabab
+S -> AbB -> AbaB -> AbabB -> Abab -> aAbab -> aaAbab -> aaaAbab -> aaabab
 
 Parse tree
 

@@ -1,6 +1,6 @@
 36. Convert the CFG to a PDA
 
-Grammar: S → aABC, A → aB | a, B → bA | b, C → a
+Grammar: S -> aABC, A -> aB | a, B -> bA | b, C -> a
 
 P = ({q}, {a, b}, {S, A, B, C, a, b}, δ, q, S), accepting by empty stack.
 

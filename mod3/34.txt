@@ -1,6 +1,6 @@
 34. Ambiguous grammars
 
-A CFG is ambiguous if some string has two or more parse trees (equivalently, two or more leftmost derivations). Example: E → E + E | E \* E | (E) | id gives two trees for id + id \* id.
+A CFG is ambiguous if some string has two or more parse trees (equivalently, two or more leftmost derivations). Example: E -> E + E | E \* E | (E) | id gives two trees for id + id \* id.
 
 Techniques to reduce ambiguity
 
@@ -9,17 +9,17 @@ Techniques to reduce ambiguity
 
 Applying both gives an unambiguous grammar:
 
-E → E + T | T
-T → T * F | F
-F → (E) | id
+E -> E + T | T
+T -> T * F | F
+F -> (E) | id
 
 3. Dangling else: separate matched and unmatched statements.
 
-S → M | U
-M → if c then M else M | other
-U → if c then S | if c then M else U
+S -> M | U
+M -> if c then M else M | other
+U -> if c then S | if c then M else U
 
-4. Remove redundant rules: drop cycles such as A → A and duplicate ways of deriving the same string. For example, S → S S | a | ε becomes S → a S | ε.
+4. Remove redundant rules: drop cycles such as A -> A and duplicate ways of deriving the same string. For example, S -> S S | a | ε becomes S -> a S | ε.
 
 No algorithm can decide ambiguity for every CFG, and some languages are inherently ambiguous, such as {aⁱbʲcᵏ | i = j or j = k}.
 
