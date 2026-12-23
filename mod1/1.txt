@@ -1,0 +1,14 @@
+1. Intellectual Property Rights and their types
+Description: IPRs are legal rights over creations of the mind: inventions, literary and artistic works, designs, symbols, names and images used in commerce. They give the creator or owner a time-limited exclusive right to use, license or sell the creation, and to stop others from using it without permission. They reward creators and encourage innovation.
+
+Types:
+1. Patents
+2. Trademarks
+3. Copyright
+4. Industrial designs
+5. Geographical Indications (GI)
+6. Trade secrets
+7. Plant varieties and farmers' rights
+8. Semiconductor integrated circuit layout designs
+
+---

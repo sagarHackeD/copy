@@ -1,14 +1,7 @@
-31. Design CFGs
-32. PDA for L = {wcwᴿ | w ∈ {a, b}\*}
-33. LMD, RMD and parse tree for aaabab
-34. Ambiguous grammars
-35. Show S -> aS | aSbS | ε is ambiguous (string aab)
-36. Convert the CFG to a PDA
-41. Remove ε-productions and unit productions
-42. LMD, RMD and parse tree for +\*-xyxy
-43. Convert to CNF
-44. L = {0ⁿ1ⁿ2ⁿ | n ≥ 1} is not context-free
-45. Closure properties of CFLs
-46. Prove these are not context-free
-51. Turing Machine: definition and working
-52. TM for L = {aⁿbⁿcⁿ | n ≥ 1}
+1. Intellectual Property Rights and their types
+12. Obtaining a patent, from idea to grant
+13. Design registration procedure
+15. Copyright registration process and benefits
+16. Trademark registration flowchart
+17. Copyright infringement, criminal offence, cognizable offence
+18. Copyright, its classes and the two exclusive rights

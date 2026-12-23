@@ -1,0 +1,12 @@
+13. Design registration procedure
+Designs are registered under the Designs Act, 2000, not the Patents Act. A design is the shape, configuration, pattern, ornament or colour composition applied to an article by an industrial process, and it must appeal to the eye. It must be new or original, not previously published, and not contrary to public order or morality. The flowchart below shows the steps.
+ 
+ Design novelty search
+ Prepare drawings, classify 
+ File application (Form 1) 
+ Examination by Examiner -> Objection: reply in 3 months 
+ Acceptance, registration 
+ Publication in Designs Journal -> Cancellation petition possible 
+ Certificate issued 
+ 10 years, extendable by 5 
+

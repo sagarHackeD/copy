@@ -1,9 +1,0 @@
-44. L = {0ⁿ1ⁿ2ⁿ | n ≥ 1} is not context-free
-
-1. Assume L is a CFL with pumping length p.
-2. Choose z = 0ᵖ1ᵖ2ᵖ.
-3. Write z = uvwxy with |vwx| ≤ p and |vx| ≥ 1.
-4. Since |vwx| ≤ p, vwx cannot contain both 0s and 2s.
-5. So uv²wx²y increases the count of at least one symbol and at most two. The three counts are no longer equal.
-6. Hence uv²wx²y ∉ L, a contradiction. L is not context-free.
-
